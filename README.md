@@ -1,6 +1,6 @@
-## Hi there 👋
 
-<h1 align="center">Hi 👋, I'm Yuvannujan Kurunathan</h1>
+
+<h1 align="center"> Hi 👋, I'm Yuvannujan Kurunathan</h1>
 
 <p align="center">
 <b>AI & Data Engineering Enthusiast | Data Analytics | ETL Pipelines | Power BI | Python</b>
