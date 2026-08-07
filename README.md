@@ -94,44 +94,75 @@
 
 ---
 
-# 🚀 Featured Projects
+## 📂 Featured Projects
 
-📊 **Online Shop Data Warehouse & ETL Pipeline**
+### 📊 Online Shop Data Warehouse & ETL Pipeline
 
-- Star Schema
-- SQL Server
-- SSIS ETL
-- Data Warehouse
-- Power BI
+**Tech:** `SQL Server` `SSIS` `ETL` `Data Warehouse`
 
----
+✔ Star Schema Design
 
-📈 **SSAS OLAP Cube & Power BI Dashboard**
+✔ Automated ETL Pipeline
 
-- SSAS Multidimensional Cube
-- OLAP
-- Drill Down
-- Drill Through
-- Power BI Reporting
+✔ Data Cleaning & Transformation
+
+✔ Fact & Dimension Tables
 
 ---
 
-🤖 **AI & RAG Applications**
+### 📈 SSAS OLAP Cube & Power BI Dashboard
 
-- Python
-- FastAPI
-- LLM APIs
-- Vector Embeddings
-- Prompt Engineering
+**Tech:** `SSAS` `Power BI` `Excel` `DAX`
+
+✔ Multidimensional Cube
+
+✔ OLAP Operations
+
+✔ Drill-down & Drill-through
+
+✔ Interactive Dashboards
 
 ---
 
-💻 **Smart Campus Operation Hub**
+### 🤖 AI & RAG Applications
 
-- Spring Boot
-- React
-- REST APIs
-- MySQL
+**Tech:** `Python` `FastAPI` `RAG` `LLM`
+
+✔ Prompt Engineering
+
+✔ Embeddings
+
+✔ REST APIs
+
+✔ Production-ready AI Solutions
+
+---
+
+### 🏫 Smart Campus Operation Hub
+
+**Tech:** `Spring Boot` `React` `MySQL`
+
+✔ Incident Ticketing
+
+✔ REST APIs
+
+✔ Role-Based Access
+
+✔ Image Uploads
+
+---
+
+### 💰 Online Auction System
+
+**Tech:** `MongoDB` `Express.js` `React` `Node.js`
+
+✔ Real-time Bidding
+
+✔ Socket.io
+
+✔ PayPal Integration
+
+✔ OTP Verification
 
 ---
 
